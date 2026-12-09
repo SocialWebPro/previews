@@ -158,7 +158,8 @@ tbody tr:last-child td{border-bottom:0}
 .foot img{height:96px;width:auto}
 .foot h4{font-family:'Besley',Georgia,serif;font-weight:700;font-size:17px;color:#6E2413;margin:0 0 10px}
 .foot a{display:block;text-decoration:none;padding:3px 0}
-.foot small{grid-column:1/-1;border-top:1px solid rgba(42,26,16,.25);padding-top:18px;font-size:14px;color:#4A3520}
+.foot small{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px 24px;grid-column:1/-1;border-top:1px solid rgba(42,26,16,.25);padding-top:18px;font-size:14px;color:#4A3520}
+.foot small a{display:inline;padding:0;text-decoration:underline}.foot .soc{display:flex;align-items:center;gap:22px}.foot .soc a{display:block;text-decoration:none}.foot .soc img{height:44px;width:auto;display:block}
 
 @container (max-width:1240px){.nav{display:none}.tel{margin-left:auto}}
 @container (max-width:900px){.rev-head{grid-template-columns:auto minmax(0,1fr)}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.years{grid-template-columns:repeat(2,minmax(0,1fr))}.foot{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -180,7 +181,7 @@ tbody tr:last-child td{border-bottom:0}
 .band{height:240px}.trust{justify-content:flex-start;gap:12px 22px}.trust img{height:46px}
 table{min-width:0;font-size:14px}th,td{padding:12px 3px}td.n{font-size:16px}thead th{font-size:12px}.tbl-wrap{padding-inline:10px}
 }
-
+.pg .foot{padding-bottom:64px}
 @media (max-width:760px){.pg .hero-in{min-height:calc(100svh - var(--chrome,120px));justify-content:flex-end}}
 @media (min-width:761px){.pg .hero{min-height:max(470px,calc(100vh - var(--chrome,107px)));min-height:max(470px,calc(100svh - var(--chrome,107px)))}}
 </style>
@@ -354,7 +355,7 @@ table{min-width:0;font-size:14px}th,td{padding:12px 3px}td.n{font-size:16px}thea
 <div><h4>Reservations</h4><a href="tel:+16618672511">661-867-2511</a><a href="mailto:info@rankinranch.com">info@rankinranch.com</a><a href="https://www.rankinranch.com/?page_id=10">Request a brochure</a></div>
 <div><h4>The ranch</h4><a href="#history">Our history</a><a href="#days">Activities</a><a href="#lodging">Lodging</a><a href="#rates">Rates</a></div>
 <div><h4>Find us</h4><span>23500 Walker Basin Road<br>Caliente, CA 93518<br>Mail: P.O. Box 36</span><a href="https://www.rankinranch.com/directions">Directions</a></div>
-<small>© 2026 Rankin Ranch. A California cattle and guest ranch since 1863.</small>
+<small><span>© 2026 Rankin Ranch. All rights reserved. <a href="https://www.rankinranch.com/privacy-policy">Privacy Policy</a></span><span class="soc"><a href="https://www.facebook.com/RankinRanchCaliente" aria-label="Rankin Ranch on Facebook"><img loading="lazy" decoding="async" src="images/soc1.png" alt=""></a><a href="http://www.tripadvisor.com/Hotel_Review-g32138-d125086-Reviews-Rankin_Ranch-Caliente_California.html" aria-label="Rankin Ranch on Tripadvisor"><img loading="lazy" decoding="async" src="images/soc2.png" alt=""></a><a href="http://www.top50ranches.com/" aria-label="Top 50 Ranches"><img loading="lazy" decoding="async" src="images/soc3.png" alt=""></a><a href="http://www.ranchweb.com/" aria-label="RanchWeb"><img loading="lazy" decoding="async" src="images/soc4.png" alt=""></a></span></small>
 </footer>
 </div>
 <script>(function(){var h=document.querySelector('.hero');function f(){document.documentElement.style.setProperty('--chrome',h.offsetTop+'px')}f();addEventListener('resize',f)})()</script>
