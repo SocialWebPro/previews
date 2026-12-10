@@ -130,9 +130,9 @@ h1.hl{font-size:clamp(50px,6cqw,92px);line-height:.92}
 @container (max-width:760px){
 .pg{font-size:17px}
 .top{gap:14px}.brand img{height:54px}.tel{font-size:21px}.top .btn{display:none}
-.hero{min-height:620px}.hero>img{object-position:58% 50%}
+.hero{min-height:0}.hero>img{object-position:58% 50%}.season{font-size:13.5px;padding-block:7px}.tel{padding:10px 0}.foot a{padding:9px 0}
 .shade{background:linear-gradient(0deg,rgba(12,28,19,.94) 0%,rgba(12,28,19,.62) 55%,rgba(12,28,19,.1) 100%)}
-.hero-in{padding-top:150px;padding-bottom:26px}
+.hero-in{padding-top:40px;padding-bottom:24px;min-height:520px;justify-content:flex-end}
 .facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}.facts b{font-size:23px}
 .split,.signrow,.cab,.cards,.revs,.rev-head,.tiers{grid-template-columns:minmax(0,1fr)}
 .snaps{height:auto;display:flex;flex-direction:column;gap:20px}.snaps figure{position:static;width:100%;transform:none!important}
@@ -144,6 +144,7 @@ h1.hl{font-size:clamp(50px,6cqw,92px);line-height:.92}
 .band{height:230px}
 }
 
+@media (max-width:760px){.pg .hero-in{min-height:calc(100svh - var(--chrome,170px))}}
 @media (min-width:761px){.pg .hero{min-height:max(470px,calc(100vh - var(--chrome,107px)));min-height:max(470px,calc(100svh - var(--chrome,107px)))}}
 </style>
 </head>
