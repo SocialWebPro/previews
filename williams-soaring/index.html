@@ -35,9 +35,9 @@ img{display:block;max-width:100%}
 
 .note{height:var(--strip);background:var(--ink);color:#dbe6f0;font-size:12.5px;display:grid;place-items:center;text-align:center}
 header{position:sticky;top:0;z-index:20;height:var(--head);background:#fff;border-bottom:3px solid var(--stripe);display:flex;align-items:center;gap:28px;padding:0 var(--pad)}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;color:var(--stripe);font:700 clamp(15px,1.5vw,20px)/1.1 Domine,Georgia,serif;letter-spacing:.03em;text-transform:uppercase}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;color:var(--stripe);font:700 clamp(15px,1.5vw,20px)/1.1 Domine,Georgia,serif;letter-spacing:.03em;text-transform:uppercase;white-space:nowrap}
 .brand svg{width:68px;height:44px;flex:none}
-nav{display:flex;gap:26px;font-size:15px}
+nav{display:flex;gap:clamp(14px,1.75vw,26px);font-size:clamp(14px,1.05vw,15px);white-space:nowrap}
 nav a{text-decoration:none}nav a:hover{color:var(--tip)}
 header .tel{font-weight:700;text-decoration:none;color:var(--tip);white-space:nowrap}
 
@@ -90,17 +90,16 @@ section{padding:clamp(72px,9vw,132px) var(--pad)}
 .also .row{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:12px}
 .also .big{font-size:32px}
 
-.learn{padding:0;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1fr)}
-.learn .pic{position:relative;min-height:640px}
-.learn .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 50%}
-.learn .txt{padding:clamp(64px,8vw,116px) var(--pad) clamp(64px,8vw,116px) clamp(28px,5vw,80px)}
+.learn{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(40px,6vw,96px);align-items:start}
+.learn .pic{width:100%;height:auto;margin:38px 0 34px}
+.learn .path{margin-top:10px}
 .path{list-style:none;margin:40px 0 0;padding:0}
 .path li{position:relative;padding:0 0 30px 40px}
 .path li:before{content:"";position:absolute;left:0;top:5px;width:22px;height:22px;border-radius:50%;border:4px solid var(--stripe);background:#fff}
 .path li:not(:last-child):after{content:"";position:absolute;left:9.5px;top:27px;bottom:-5px;width:3px;background:var(--stripe)}
 .path li:last-child:before{background:var(--tip);border-color:var(--tip)}
 .path p{margin-top:6px;color:var(--mute)}
-.cost{display:grid;grid-template-columns:1fr 1fr;gap:28px;border-top:1px solid var(--line);padding-top:26px;margin:4px 0 30px}
+.cost{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:0}
 .cost .big{font-size:30px;display:block;margin-bottom:6px}
 .cost small{font-size:14.5px;color:var(--mute);display:block;line-height:1.5}
 
@@ -146,22 +145,21 @@ section{padding:clamp(72px,9vw,132px) var(--pad)}
 footer{padding:30px var(--pad);display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between;font-size:14px;color:var(--mute)}
 .callbar{display:none}
 
-@media(max-width:1180px){nav{display:none}}
+@media(max-width:1200px){nav{display:none}}
 @media(max-width:1020px){
  .field{grid-template-columns:1fr;padding:0 var(--pad)}.field>div,.field>div+div{padding:22px 0;border-left:0}.field>div+div{border-top:1px solid var(--line)}
  .board,.learn,.family,.fleet .top,.hangar .in,.visit{grid-template-columns:minmax(0,1fr)}
  .chart{border-right:0;border-bottom:1px solid var(--line)}
- .learn .pic{min-height:0;height:min(90vw,560px)}.learn .txt{padding-inline:var(--pad)}
  .visit dl{padding-inline:var(--pad)}
 }
 @media(max-width:900px){
  :root{--head:60px}
  body{padding-bottom:64px}
  header .tel{display:none}.brand svg{width:56px;height:37px}.brand{font-size:16px}
- .hero{display:flex;flex-direction:column;background:var(--ink);color:#fff;height:calc(100svh - var(--head) - var(--strip) - 64px);min-height:500px}
- .hero picture{position:relative;inset:auto;flex:1 1 0;min-height:0}
+ .hero{display:flex;flex-direction:column;background:linear-gradient(#4b7cb7,#a4c4d9 62%,#b4cfdf);height:calc(100svh - var(--head) - var(--strip) - 64px);min-height:460px}
+ .hero picture{position:relative;inset:auto;flex:1 1 0;min-height:0;-webkit-mask:linear-gradient(transparent,#000 12%,#000 80%,transparent);mask:linear-gradient(transparent,#000 12%,#000 80%,transparent)}
  .hero img{object-position:50% 50%;position:absolute;inset:0}
-  .hero div{position:static;width:auto;padding:22px var(--pad) 26px}
+  .hero div{position:static;width:auto;padding:4px var(--pad) 24px}
  h1{font-size:clamp(38px,11.4vw,54px)}.hero p{margin:12px 0 18px;font-size:15.5px;line-height:1.5}
  .hero .go{display:none}.hero .alt{width:100%;justify-content:center}
  .chart{padding:16px 8px 8px 4px}.chart text{font-size:27px}.gl text{font-size:36px!important}
@@ -175,6 +173,7 @@ footer{padding:30px var(--pad);display:flex;flex-wrap:wrap;gap:10px 30px;justify
  .callbar{position:fixed;inset:auto 0 0;height:64px;z-index:30;display:grid;grid-template-columns:1.4fr 1fr;background:#fff;border-top:1px solid var(--line)}
  .callbar a{display:grid;place-items:center;font-weight:700;text-decoration:none;font-size:15.5px}.callbar a:first-child{background:var(--tip);color:#fff}
 }
+@media(max-width:900px) and (max-height:720px){h1{font-size:35px}.hero p{margin:9px 0 14px;font-size:15px;line-height:1.42}.hero div{padding-bottom:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero img{animation:none}*{transition:none!important}}
 </style>
 </head>
@@ -223,19 +222,21 @@ footer{padding:30px var(--pad);display:flex;flex-wrap:wrap;gap:10px 30px;justify
 </section>
 
 <section class="learn" id="learn">
- <div class="pic"><img src="images/ask21-hangar.webp" alt="Nose and tandem cockpit of an ASK 21 B two-seat trainer in the hangar" loading="lazy"></div>
- <div class="txt">
+ <div>
   <h2>From your first lesson to your license</h2>
+  <img class="pic" src="images/ask21-hangar.webp" width="1800" height="1013" alt="ASK 21 B two-seat trainer in the hangar at Williams" loading="lazy">
+  <div class="cost">
+   <div><span class="big">$7,500 to $9,500</span><small>Estimated total for a first-time pilot</small></div>
+   <div><span class="big">$5,500 to $7,800</span><small>Estimated glider add-on if you already hold a license and are current</small></div>
+  </div>
+ </div>
+ <div>
   <ol class="path">
    <li><h3>Discovery flight</h3><p>Meet the glider, get the basics on the ground and see how it feels in the air.</p></li>
    <li><h3>Solo</h3><p>You can fly alone from age 14. It usually takes 30 to 50 flights to get there.</p></li>
    <li><h3>Private glider pilot</h3><p>From age 16, with at least 10 hours of flight time, 20 training flights and 10 solo flights. Then the FAA knowledge test and a check ride. We have an FAA examiner on staff.</p></li>
    <li><h3>Farther and higher</h3><p>Cross-country, mountain wave, SSA badges, and commercial or instructor ratings.</p></li>
   </ol>
-  <div class="cost">
-   <div><span class="big">$7,500 to $9,500</span><small>Estimated total for a first-time pilot</small></div>
-   <div><span class="big">$5,500 to $7,800</span><small>Estimated glider add-on if you already hold a license and are current</small></div>
-  </div>
   <p>You don't need a medical certificate for any glider rating.</p>
   <p style="margin-top:26px"><a class="btn go" href="tel:+15304735600">Ask about lessons</a></p>
  </div>
