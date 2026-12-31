@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Captain Newport | Luxury yacht charters in Newport Beach, California</title>
+<meta name="description" content="Private yacht charters in Newport Beach with a captain included. Choose from twenty yachts from 25 to 143 feet, for up to 120 guests.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="images/mark.webp">
+<link rel="preload" as="image" href="images/hero.webp" media="(min-width: 761px)">
+<link rel="preload" as="image" href="images/hero-m.webp" media="(max-width: 760px)">
+<style>
+@font-face{font-family:Kumbh;font-weight:400;font-display:swap;src:url(fonts/kumbh-sans-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Kumbh;font-weight:600;font-display:swap;src:url(fonts/kumbh-sans-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Kumbh;font-weight:700;font-display:swap;src:url(fonts/kumbh-sans-latin-700-normal.woff2) format('woff2')}
+:root{--navy:#101e48;--blue:#1c5bb0;--sky:#e3eff3;--line:#c4d3de;--mute:#4b5a7c;--sun:#ffb27a;--pad:clamp(20px,5vw,80px);--head:80px}
+*,*:before,*:after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--head);-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--navy);font:400 17px/1.6 Kumbh,'Century Gothic',sans-serif}
+h1,h2,h3{margin:0;font-weight:600;line-height:1.08;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(34px,4.2vw,60px)}h3{font-size:21px;letter-spacing:-.01em;line-height:1.25}
+p{margin:0;text-wrap:pretty}a{color:inherit}ul{list-style:none;margin:0;padding:0}img{display:block;max-width:100%;height:auto}
+:focus-visible{outline:3px solid #ef7d3c;outline-offset:3px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border:0;border-radius:27px;background:var(--navy);color:#fff;font:600 17px/1 Kumbh,sans-serif;text-decoration:none;white-space:nowrap;cursor:pointer}
+.btn:hover{background:var(--blue)}.btn.sun{background:var(--sun);color:var(--navy)}.btn.sun:hover{background:#ffc89f}
+header{position:sticky;top:0;z-index:5;height:var(--head);background:#fff;display:flex;align-items:center;gap:30px;padding:0 var(--pad)}
+.logo{display:flex;align-items:center;gap:14px;margin-right:auto}.logo img:first-child{width:92px}.logo img:last-child{width:178px}
+nav{display:flex;gap:28px}nav a{text-decoration:none;white-space:nowrap;padding:8px 0}nav a:hover{text-decoration:underline;text-underline-offset:6px}
+header .btn{min-height:46px;padding:0 22px}
+.hero{position:relative;height:clamp(520px,calc(100svh - var(--head) - 126px),900px);overflow:hidden;background:#d3e6ea}
+.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 47%}
+.say{position:relative;padding:clamp(24px,4vh,52px) var(--pad) 0}
+h1{font-size:clamp(42px,5vw,80px);line-height:1;max-width:13em}
+.say p{font-size:clamp(18px,1.5vw,21px);line-height:1.5;max-width:34em;margin-top:14px}
+.pick{display:flex;flex-wrap:wrap;gap:18px clamp(28px,5vw,80px);align-items:end;padding:22px var(--pad) 26px;background:var(--navy);color:#fff}
+fieldset{border:0;margin:0;padding:0;min-width:0}legend{padding:0;margin-bottom:9px;font-weight:600}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg label{position:relative;cursor:pointer}.seg input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.seg span{display:grid;place-items:center;min-height:44px;padding:0 18px;border:1.5px solid #6d7eab;border-radius:22px;white-space:nowrap}
+.seg label:hover span{border-color:#fff}.seg input:checked+span{background:var(--sun);border-color:var(--sun);color:var(--navy);font-weight:600}
+.seg input:disabled+span{opacity:.38;border-style:dashed}.seg input:focus-visible+span{outline:3px solid #fff;outline-offset:3px}
+.pick .btn{margin-left:auto}
+section{padding:clamp(60px,8vw,116px) var(--pad)}
+.fleet .top{display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between;align-items:end;margin-bottom:40px}.fleet .top p{color:var(--mute);max-width:34em}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:46px 28px}
+.y a{display:grid;grid-template-columns:1fr auto;gap:4px 16px;text-decoration:none}
+.y img{grid-column:1/-1;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px;margin-bottom:12px}
+.y a:hover h3{text-decoration:underline;text-underline-offset:5px}.y .pr{font-weight:700;font-size:21px;line-height:1.25;text-align:right}
+.y .in{grid-column:1/-1;color:var(--mute);font-size:16px;line-height:1.5}
+.more{margin-top:48px}
+.big{background:var(--navy);color:#fff;padding-top:0;padding-left:0;padding-right:0}
+.big>img{width:100%;height:clamp(420px,58vw,820px);object-fit:cover;object-position:50% 45%}
+.big .in{display:grid;grid-template-columns:1.1fr 1fr;gap:32px clamp(32px,6vw,100px);padding:clamp(40px,5vw,72px) var(--pad) 0}
+.big p{margin:18px 0 28px;color:#cdd7ee;max-width:34em}
+.toys li{display:flex;justify-content:space-between;gap:20px;padding:13px 0;border-top:1px solid #3b4b7c}.toys b{font-weight:600}
+.where .three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;margin-top:44px}
+.where img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px;margin-bottom:18px}.where h3{font-size:26px;margin-bottom:8px}.where p{color:var(--mute)}
+.party{background:var(--sky);display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,5vw,88px);align-items:center}
+.party img{width:100%;border-radius:6px}.party p{margin:18px 0 28px;max-width:32em}
+.food{display:grid;grid-template-columns:1fr 1fr;gap:28px clamp(28px,6vw,100px)}
+.food p{margin-top:18px;max-width:33em;color:var(--mute)}.menus li{font-size:clamp(24px,2.4vw,34px);font-weight:600;letter-spacing:-.02em;border-top:1px solid var(--line);padding:11px 0}
+.end{position:relative;min-height:clamp(600px,60vw,900px);display:flex;flex-direction:column;justify-content:flex-start;background:#c98f86 url(images/cockpit.webp) 50% 12%/cover}
+.end h2{max-width:12em}.end p{font-size:20px;max-width:30em;margin:16px 0 24px;font-weight:600}
+footer{background:var(--navy);color:#cdd7ee;padding:34px var(--pad);display:flex;flex-wrap:wrap;gap:10px 40px;justify-content:space-between;font-size:16px}
+.bar{display:none}
+@media(max-width:1180px){nav{display:none}}
+@media(max-width:1020px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pick .btn{margin-left:0}}
+@media(max-width:820px){.party,.food,.big .in{grid-template-columns:minmax(0,1fr)}.where .three{grid-template-columns:minmax(0,1fr)}.where img{aspect-ratio:3/2}}
+@media(max-width:760px){:root{--head:66px}body{padding-bottom:64px}.logo img:first-child{width:70px}.logo img:last-child{width:146px}header .btn{display:none}
+.hero{height:clamp(520px,calc(100svh - var(--head) - 120px),720px)}.hero picture img{object-position:50% 78%}.say{padding-top:24px}h1{font-size:clamp(38px,11vw,50px)}.say p{margin-top:12px}
+.pick{padding-top:20px}.seg span{padding:0 14px}.pick .btn{width:100%}
+.end{min-height:700px;background-position:42% 100%}
+.bar{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 0 0;z-index:6;height:64px;background:#fff;border-top:1px solid var(--line)}.bar a{display:grid;place-items:center;text-decoration:none;font-weight:600}.bar a:first-child{background:var(--navy);color:#fff}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr);gap:38px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><a class="logo" href="#top" aria-label="Captain Newport, top of page"><img src="images/mark.webp" alt="" width="620" height="200"><img src="images/word.webp" alt="" width="840" height="72"></a>
+<nav aria-label="Main"><a href="#yachts">Yachts and prices</a><a href="#where">Where to go</a><a href="#party">Party yachts</a><a href="#food">Catering</a></nav>
+<a class="btn" href="tel:+19495153530">(949) 515-3530</a></header>
+<main id="top">
+<div class="hero"><picture><source media="(max-width: 760px)" srcset="images/hero-m.webp"><img src="images/hero.webp" alt="A silver VanDutch yacht cruising past the palms and homes of Newport Harbor" width="2400" height="1892" fetchpriority="high"></picture>
+<div class="say"><h1>Luxury yacht charters in Newport Beach</h1><p>Twenty yachts from 25 to 143 feet, for up to 120 guests. Your captain is included on every one.</p></div></div>
+<form class="pick" id="pick" aria-label="Find a yacht">
+<fieldset><legend>How many guests?</legend><div class="seg"><label><input type="radio" name="g" value="6"><span>Up to 6</span></label><label><input type="radio" name="g" value="12" checked><span>7 to 12</span></label><label><input type="radio" name="g" value="44"><span>13 to 44</span></label><label><input type="radio" name="g" value="120"><span>45 to 120</span></label></div></fieldset>
+<fieldset><legend>How long?</legend><div class="seg"><label><input type="radio" name="h" value="2"><span>2 hours</span></label><label><input type="radio" name="h" value="3"><span>3 hours</span></label><label><input type="radio" name="h" value="4" checked><span>4 hours</span></label><label><input type="radio" name="h" value="6"><span>6 hours</span></label><label><input type="radio" name="h" value="8"><span>8 hours</span></label></div></fieldset>
+<a class="btn sun" href="#yachts" id="go">See yachts</a></form>
+
+<section class="fleet" id="yachts"><div class="top"><h2 id="count" aria-live="polite">Yachts and prices</h2><p>Prices are for the whole yacht, not per person. Captain and cleaning are always included. On the larger yachts, taxes, crew gratuity and fuel can be added to the price shown.</p></div>
+<ul class="grid" id="grid"></ul><p class="more"><button class="btn" id="more" type="button" hidden></button></p>
+<noscript><p><a href="https://www.captainnewport.com/">See every yacht on our current site</a></p></noscript></section>
+
+<section class="big"><img src="images/jacuzzi.webp" alt="Guests in the hot tub on the 100 foot Azimut at sunset" width="1340" height="893" loading="lazy">
+<div class="in"><div><h2>Watch the sunset from the hot tub</h2><p>The 100 ft Azimut has four staterooms, a full galley and a jacuzzi on deck. Kayaks, paddle boards and fishing gear come aboard with you.</p><a class="btn sun" href="https://www.captainnewport.com/100-ft-azimut">See the 100 ft Azimut</a></div>
+<ul class="toys"><li><b>Four hours, up to 12 guests</b><span>$9,995</span></li><li><b>Add a water slide</b><span>$750</span></li><li><b>Add two jet skis</b><span>$1,500</span></li><li><b>Add two e-foils with an instructor</b><span>$900</span></li><li><b>Add a private chef, plus provisions</b><span>$1,695</span></li></ul></div></section>
+
+<section class="where" id="where"><h2>Pick a direction</h2><div class="three">
+<div><img src="images/absolute.webp" alt="A white Absolute yacht in Newport Harbor" width="900" height="600" loading="lazy"><h3>The harbor and coast</h3><p>Three or four hours past the waterfront homes and out along the cliffs. The easy choice for a birthday or a sunset.</p></div>
+<div><img src="images/tw125.webp" alt="The 125 foot TransWorld off Catalina Island" width="1080" height="720" loading="lazy"><h3>Catalina Island</h3><p>Go for the day to Avalon or Two Harbors, or ask about a weekend away.</p></div>
+<div><img src="images/fishing.webp" alt="The 38 foot Mediterranean running along the coast" width="1080" height="720" loading="lazy"><h3>Whales and dolphins</h3><p>Blue whales pass from May to November, gray whales from December to April.</p></div></div></section>
+
+<section class="party" id="party"><img src="images/party.webp" alt="A group in matching captain hats on board" width="1080" height="720" loading="lazy">
+<div><h2>Bring the whole party</h2><p>Four yachts carry more than 12 guests: two in Newport Beach for up to 44, and two in Long Beach for up to 80 and 120. All of them come with crew and bartenders.</p><a class="btn" href="#yachts" id="pbtn">See party yachts</a></div></section>
+
+<section class="food" id="food"><div><h2>Lunch, handled</h2><p>Choose from five catering menus, with a minimum of 8 orders. Or bring your own: for $195 we do the shopping and pick up your food, so it’s on board when you arrive.</p><p><a href="https://www.captainnewport.com/captain-newport-cateringmenus">See the menus</a></p></div>
+<ul class="menus"><li>Mediterranean</li><li>Fresh bites</li><li>Italian</li><li>Sushi</li><li>Taco bar</li></ul></section>
+
+<section class="end" id="book"><h2>Tell us the date. We’ll find the yacht.</h2><p>Rated 4.9 out of 5 by 237 people on Google. One guest wrote: “Reuben took care of every detail.”</p>
+<div class="two"><a class="btn" href="tel:+19495153530">Call (949) 515-3530</a></div></section>
+</main>
+<footer><span>Captain Newport<br>2727 Newport Blvd, Suite 201, Newport Beach, CA 92663</span><span><a href="mailto:info@captainnewport.com">info@captainnewport.com</a><br>Prices from the company’s site, December 31, 2026</span></footer>
+<div class="bar"><a href="tel:+19495153530">Call to book</a><a href="#pick">Find a yacht</a></div>
+<script>
+(function(){
+var Y=[{"i":"rib","s":"images/rib.webp","n":"25 ft SPX RIB","g":6,"p":{"3":995,"4":1495,"6":1895},"x":"Captain, fuel, cleaning and taxes included","u":"https://www.captainnewport.com/2022spxribsport25"},{"i":"fishing","s":"images/fishing.webp","n":"38 ft Mediterranean, for fishing","g":6,"p":{"6":3295},"x":"Captain, fisherman, fuel, cleaning and taxes included","u":"https://www.captainnewport.com/fishing-up-to-6-guests-captainnewport"},{"i":"vd42","s":"images/vd42.webp","n":"42 ft VanDutch","g":12,"p":{"3":2395,"4":2995,"6":4395,"8":5895},"x":"Captain, fuel, cleaning and taxes included","u":"https://www.captainnewport.com/42-ft-vandutch"},{"i":"sun43","s":"images/sun43.webp","n":"43 ft Sundancer","g":12,"p":{"3":2395,"4":2995,"6":4695,"8":5795},"x":"Captain, fuel, cleaning and taxes included","u":"https://www.captainnewport.com/43-ft-searaysundancer"},{"i":"catamaran","s":"images/catamaran.webp","n":"44 ft Lagoon catamaran","g":12,"p":{"3":2695,"4":3295,"6":5395},"x":"Captain, bartender, fuel, cleaning and taxes included","u":"https://www.captainnewport.com/44-ft-lagoon-catamaran"},{"i":"carver","s":"images/carver.webp","n":"40 ft Carver","g":12,"p":{"3":2895,"4":3495,"6":5195,"8":6295},"x":"Captain, bartender, fuel, cleaning and taxes included","u":"https://www.captainnewport.com/40-ft-carver-up-to-12-guests"},{"i":"sun52","s":"images/sun52.webp","n":"52 ft Sundancer","g":12,"p":{"3":2995,"4":3895,"6":5695,"8":6495},"x":"Captain, fuel, cleaning and taxes included","u":"https://www.captainnewport.com/52-ft-sundancer"},{"i":"absolute","s":"images/absolute.webp","n":"55 ft Absolute","g":12,"p":{"3":3995,"4":4995,"6":6995,"8":8295},"x":"Captain, bartender, fuel, cleaning and taxes included","u":"https://www.captainnewport.com/55-ft-absolute"},{"i":"vd55","s":"images/vd55.webp","n":"55 ft VanDutch","g":12,"p":{"4":5695,"6":7195,"8":8295},"x":"Captain, bartender, fuel, cleaning and taxes included","u":"https://www.captainnewport.com/vice-55-vandutch-up-to-12-people"},{"i":"monte","s":"images/monte.webp","n":"76 ft Monte Carlo","g":12,"p":{"4":8495,"6":11495,"8":15495},"x":"Captain, crew, bartender and cleaning included","u":"https://www.captainnewport.com/76ftmontecarlo"},{"i":"cheoy","s":"images/cheoy.webp","n":"87 ft Cheoy Lee","g":12,"p":{"4":8495,"6":11695,"8":14495},"x":"Captain, crew, bartender and cleaning included","u":"https://www.captainnewport.com/87-ft-cheoylee"},{"i":"azimut90","s":"images/azimut90.webp","n":"90 ft Azimut","g":12,"p":{"4":9795,"6":12995,"8":16495},"x":"Captain, crew, bartender and cleaning included","u":"https://www.captainnewport.com/90-ft-azimut"},{"i":"azimut100","s":"images/azimut100.webp","n":"100 ft Azimut","g":12,"p":{"4":9995,"6":13995,"8":17995},"x":"Captain, crew, bartender and cleaning included","u":"https://www.captainnewport.com/100-ft-azimut"},{"i":"tw106","s":"images/tw106.webp","n":"106 ft TransWorld","g":12,"p":{"4":10995,"6":14995,"8":18995},"x":"Captain, crew, bartender and cleaning included","u":"https://www.captainnewport.com/106-ft-transworld"},{"i":"tw125","s":"images/tw125.webp","n":"125 ft TransWorld","g":12,"p":{"6":14995,"8":19995},"x":"Captain, crew, bartender and cleaning included","u":"https://www.captainnewport.com/125-foot-transworld-pricing"},{"i":"aurora","s":"images/aurora.webp","n":"143 ft Aurora","g":12,"p":{},"x":"Captain, five crew, cleaning, two jet skis and taxes included","u":"https://www.captainnewport.com/143ft-aurora"},{"i":"hatteras","s":"images/hatteras.webp","n":"65 ft Hatteras","g":44,"p":{"2":2895,"3":3995,"4":4995},"x":"Captain, crew, bartender, fuel and cleaning included","u":"https://www.captainnewport.com/newport-beach-partyyacht-44guests"},{"i":"willard","s":"images/willard.webp","n":"65 ft Willard","g":32,"p":{"2":2995,"3":3795},"x":"Captain, crew, bartender, fuel and cleaning included","u":"https://www.captainnewport.com/partyyacht-newport-beach-30-guests"},{"i":"ibiza","s":"images/ibiza.webp","n":"81 ft party yacht, Long Beach","g":80,"p":{"3":5895,"4":6595},"x":"Captain, crew, two bartenders, fuel and cleaning included","u":"https://www.captainnewport.com/partyyachtlongbeach"},{"i":"majorca","s":"images/majorca.webp","n":"115 ft party yacht, Long Beach","g":120,"p":{"3":7995,"4":9495},"x":"Captain, crew, three bartenders, fuel and cleaning included","u":"https://www.captainnewport.com/party-yacht-long-beach-120pp"}],f=document.getElementById('pick'),grid=document.getElementById('grid'),more=document.getElementById('more'),all=false;
+function fit(y,g){return g==6?y.g<=12:g==12?y.g==12:g==44?y.g>12:y.g>44}
+function money(n){return '$'+n.toLocaleString('en-US')}
+function draw(){
+ var g=+f.g.value;
+ [].forEach.call(f.h,function(r){r.disabled=!Y.some(function(y){return fit(y,g)&&y.p[r.value]})});
+ var c=f.querySelector('[name=h]:checked');if(!c||c.disabled){(f.querySelector('[name=h][value="3"]')).checked=true}
+ var h=+f.h.value,L=Y.filter(function(y){return fit(y,g)&&(y.p[h]||y.i=='aurora')});
+ L.sort(function(a,b){return (a.p[h]||1e9)-(b.p[h]||1e9)});
+ document.getElementById('count').textContent=L.length+(L.length==1?' yacht':' yachts')+' for '+h+' hours';
+ document.getElementById('go').textContent='See '+L.length+(L.length==1?' yacht':' yachts');
+ grid.innerHTML=(all?L:L.slice(0,6)).map(function(y){return '<li class="y"><a href="'+y.u+'"><img src="'+y.s+'" alt="" width="900" height="600"><h3>'+y.n+'</h3><span class="pr">'+(y.p[h]?money(y.p[h]):'Call for price')+'</span><p class="in">Up to '+y.g+' guests. '+y.x+'.</p></a></li>'}).join('');
+ more.hidden=all||L.length<=6;more.textContent='Show all '+L.length+' yachts';
+}
+f.addEventListener('change',function(){all=false;draw()});f.addEventListener('submit',function(e){e.preventDefault()});
+more.onclick=function(){all=true;draw();var n=grid.children[6];if(n)n.querySelector('a').focus({preventScroll:true})};
+document.getElementById('pbtn').addEventListener('click',function(){f.g.value='44';f.h.value='3';all=false;draw()});
+draw();
+})();
+</script>
+</body>
+</html>
