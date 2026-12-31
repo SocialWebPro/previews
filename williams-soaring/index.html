@@ -41,13 +41,24 @@ nav{display:flex;gap:clamp(14px,1.75vw,26px);font-size:clamp(14px,1.05vw,15px);w
 nav a{text-decoration:none}nav a:hover{color:var(--tip)}
 header .tel{font-weight:700;text-decoration:none;color:var(--tip);white-space:nowrap}
 
-.hero{position:relative;height:calc(100vh - var(--head) - var(--strip));height:calc(100svh - var(--head) - var(--strip));min-height:540px;overflow:hidden;background:#74a6d6;color:var(--ink)}
-.hero picture{position:absolute;inset:0;overflow:hidden}
-.hero img{width:100%;height:100%;object-fit:cover;object-position:100% 45%;animation:drift 24s ease-out both;transform-origin:70% 45%}
-@keyframes drift{from{transform:scale(1.05)}to{transform:none}}
-.hero div{position:absolute;z-index:2;left:var(--pad);bottom:clamp(36px,8vh,84px);width:min(37vw,720px)}
+.hero{position:relative;height:calc(100vh - var(--head) - var(--strip));height:calc(100svh - var(--head) - var(--strip));min-height:540px;overflow:hidden;background:var(--ink);color:#fff}
+.reel,.reel picture{position:absolute;inset:0;overflow:hidden}
+.reel picture{opacity:0;visibility:hidden}
+.reel picture.was{opacity:1;visibility:visible}
+.reel picture.on{opacity:1;visibility:visible;z-index:1;transition:opacity 1.5s ease}
+.reel img{width:100%;height:100%;object-fit:cover;object-position:var(--at,50% 50%);transform:scale(1.05);transform-origin:70% 45%}
+.reel .on img,.reel .was img{transform:none;transition:transform 9s ease-out}
+.reel:after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(transparent 46%,rgba(16,41,74,.62) 68%,rgba(16,41,74,.94))}
+.say{position:absolute;z-index:3;left:var(--pad);right:var(--pad);bottom:clamp(26px,4.6vh,52px)}
+.say h1{font-size:clamp(42px,4.5vw,88px);max-width:12.5em}
+.row{display:flex;align-items:center;gap:32px;padding-right:330px;margin-top:clamp(16px,2.6vh,28px)}
+.plate{position:absolute;z-index:4;right:var(--pad);bottom:clamp(26px,4.6vh,52px);min-height:52px;display:flex;align-items:center;gap:20px;text-align:right;font-size:14.5px;line-height:1.35}
+.plate b{display:block;font:600 24px/1.1 'Barlow Semi Condensed',sans-serif}
+.plate button{flex:none;width:44px;height:44px;border:2px solid #fff;border-radius:50%;background:rgba(16,41,74,.45);color:#fff;padding:0;display:grid;place-items:center;cursor:pointer}
+.plate button:hover{background:var(--tip);border-color:var(--tip)}
+.plate svg{width:18px;height:18px;fill:currentColor}
 h1{font-size:clamp(42px,5.4vw,104px);line-height:.96}
-.hero p{margin:22px 0 28px;font-size:clamp(16px,1.25vw,19px)}
+.say p{order:2;max-width:31em;font-size:clamp(15px,1.1vw,18px);line-height:1.5}
 .acts{display:flex;flex-wrap:wrap;gap:12px}
 
 .field{display:grid;grid-template-columns:1.1fr 1.5fr 1.2fr;padding:0 var(--pad);border-bottom:1px solid var(--line)}
@@ -162,12 +173,16 @@ footer{padding:30px var(--pad);display:flex;flex-wrap:wrap;gap:10px 30px;justify
  :root{--head:60px}
  body{padding-bottom:64px}
  header .tel{display:none}.brand svg{width:56px;height:37px}.brand{font-size:16px}
- .hero{display:flex;flex-direction:column;background:linear-gradient(#4b7cb7,#a4c4d9 62%,#b4cfdf);height:calc(100svh - var(--head) - var(--strip) - 64px);min-height:460px}
- .hero picture{position:relative;inset:auto;flex:1 1 0;min-height:0;-webkit-mask:linear-gradient(transparent,#000 12%,#000 80%,transparent);mask:linear-gradient(transparent,#000 12%,#000 80%,transparent)}
- .hero img{object-position:50% 50%;position:absolute;inset:0}
-  .hero div{position:static;width:auto;padding:4px var(--pad) 24px}
- h1{font-size:clamp(38px,11.4vw,54px)}.hero p{margin:12px 0 18px;font-size:15.5px;line-height:1.5}
- .hero .go{display:none}.hero .alt{width:100%;justify-content:center}
+ .hero{display:flex;flex-direction:column;height:calc(100svh - var(--head) - var(--strip) - 64px);min-height:460px}
+ .reel{position:relative;inset:auto;flex:1 1 0;min-height:0}
+ .reel picture+picture{background:var(--ink)}.reel picture+picture img{height:70%}
+ .reel picture+picture:after{content:"";position:absolute;inset:44% 0 0;background:linear-gradient(transparent,var(--ink) 41%)}
+ .reel img{object-position:var(--atm,50% 50%)}
+ .reel:after{background:linear-gradient(transparent 56%,rgba(16,41,74,.8) 80%,var(--ink) 97%)}
+ .plate{position:static;margin-top:-58px;padding:0 var(--pad);justify-content:space-between;text-align:left;font-size:13.5px}.plate b{font-size:21px}
+ .say{position:static;padding:16px var(--pad) 22px}.row{display:block;margin:0;padding:0}
+ .say h1{font-size:clamp(38px,11.4vw,54px)}.say p{margin:12px 0 18px;font-size:15.5px;line-height:1.5}
+ .say .go{display:none}.say .alt{width:100%;justify-content:center}
  .chart{padding:16px 8px 8px 4px}.chart text{font-size:27px}.gl text{font-size:36px!important}
  .also,.pilots{grid-template-columns:1fr;gap:40px}
  .rhead .seg{width:100%}.seg button{flex:1;padding:0 8px}
@@ -179,8 +194,8 @@ footer{padding:30px var(--pad);display:flex;flex-wrap:wrap;gap:10px 30px;justify
  .callbar{position:fixed;inset:auto 0 0;height:64px;z-index:30;display:grid;grid-template-columns:1.4fr 1fr;background:#fff;border-top:1px solid var(--line)}
  .callbar a{display:grid;place-items:center;font-weight:700;text-decoration:none;font-size:15.5px}.callbar a:first-child{background:var(--tip);color:#fff}
 }
-@media(max-width:900px) and (max-height:720px){h1{font-size:35px}.hero p{margin:9px 0 14px;font-size:15px;line-height:1.42}.hero div{padding-bottom:16px}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero img{animation:none}*{transition:none!important}}
+@media(max-width:900px) and (max-height:720px){.say h1{font-size:34px}.say p{margin:8px 0 12px;font-size:14.5px;line-height:1.4}.say{padding:8px var(--pad) 14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reel img{transform:none}*{transition:none!important}}
 </style>
 </head>
 <body>
@@ -193,11 +208,20 @@ footer{padding:30px var(--pad);display:flex;flex-wrap:wrap;gap:10px 30px;justify
 
 <main id="top">
 <div class="hero">
- <picture><source media="(max-width:900px)" srcset="images/hero-m.webp"><img src="images/hero.webp" alt="White ASW 24 glider in flight against a clear blue sky" fetchpriority="high"></picture>
- <div>
+ <div class="reel" id="reel">
+  <picture class="on"><source media="(max-width:900px)" srcset="images/hero-m.webp"><img src="images/hero.webp" alt="White ASW 24 glider in flight against a clear blue sky" style="--at:100% 62%" fetchpriority="high"></picture>
+  <picture><source media="(max-width:900px)" data-src="images/asg32-m.webp"><img data-src="images/asg32.webp" alt="White two-seat ASG 32 Mi flying over morning fog, seen from its own wingtip" style="--at:50% 100%;--atm:58% 50%"></picture>
+  <picture><source media="(max-width:900px)" data-src="images/as33-m.webp"><img data-src="images/as33.webp" alt="White AS 33 glider flying above a layer of cloud" style="--at:50% 100%;--atm:50% 50%"></picture>
+  <picture><source media="(max-width:900px)" data-src="images/as34-m.webp"><img data-src="images/as34.webp" alt="White AS 34 Me glider with its electric motor raised, in flight" style="--at:50% 100%;--atm:50% 40%"></picture>
+  <picture><source media="(max-width:900px)" data-src="images/as35-m.webp"><img data-src="images/as35.webp" alt="White AS 35 Mi glider on a grass-lined runway" style="--at:50% 100%;--atm:46% 50%"></picture>
+ </div>
+ <div class="plate"><span id="plate"><b>ASW 24</b>In our rental fleet</span><button type="button" id="hold" aria-label="Pause the photos"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2h3.6v14H4zM10.4 2H14v14h-3.6z"/></svg></button></div>
+ <div class="say">
   <h1>Let go of the tow plane and it all goes quiet</h1>
+  <div class="row">
   <p>Glider rides, lessons and rentals from our own field in Williams, California, about an hour from Sacramento.</p>
   <span class="acts"><a class="btn go" href="tel:+15304735600">Call 530-473-5600</a><a class="btn alt" href="#rides">Compare rides</a></span>
+  </div>
  </div>
 </div>
 
@@ -319,6 +343,23 @@ footer{padding:30px var(--pad);display:flex;flex-wrap:wrap;gap:10px 30px;justify
  }
  document.querySelectorAll('.seg button').forEach(function(b){b.onclick=function(){pax=+b.dataset.n;document.querySelectorAll('.seg button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});draw()}});
  draw();
+
+ // hero photos: load after the page, then cross-fade; the button pauses them
+ var reel=document.getElementById('reel'),pics=[].slice.call(reel.children),plate=document.getElementById('plate'),hold=document.getElementById('hold'),at=0,tick,
+  calm=matchMedia('(prefers-reduced-motion: reduce)').matches,run=!calm,
+  names=[['ASW 24','In our rental fleet'],['ASG 32 Mi','Two-seat self launch, in our fleet'],['AS 33','High performance'],['AS 34 Me','Electric self launch, 15 m and 18 m'],['AS 35 Mi','20 m, pure independence']];
+ function go(){
+  var n=(at+1)%pics.length,im=pics[n].querySelector('img');
+  if(!im.complete||!im.naturalWidth)return;
+  pics.forEach(function(x,k){x.classList.toggle('was',k===at);x.classList.toggle('on',k===n)});at=n;
+  plate.innerHTML='<b>'+names[n][0]+'</b>'+names[n][1];
+ }
+ function icon(){hold.setAttribute('aria-label',run?'Pause the photos':'Play the photos');hold.querySelector('path').setAttribute('d',run?'M4 2h3.6v14H4zM10.4 2H14v14h-3.6z':'M4.5 1.5l11 7.5-11 7.5z')}
+ function beat(){clearInterval(tick);if(run)tick=setInterval(function(){if(!document.hidden)go()},6000);icon()}
+ hold.onclick=function(){run=!run;if(run)go();beat()};
+ function fill(){reel.querySelectorAll('[data-src]').forEach(function(x){x[x.tagName==='IMG'?'src':'srcset']=x.dataset.src;x.removeAttribute('data-src')})}
+ if(document.readyState==='complete')fill();else addEventListener('load',fill);
+ beat();
 
  // lesson path: the line fills as you scroll, the words stay readable throughout
  var ol=document.querySelector('.path'),li=[].slice.call(ol.children),still=matchMedia('(prefers-reduced-motion: reduce)').matches,busy=false;
