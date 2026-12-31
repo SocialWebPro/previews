@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Williams Soaring Center | Glider rides and pilot training in Williams, California</title>
+<meta name="description" content="Glider rides, lessons and sailplane rental at a family-run gliderport in Williams, California, about an hour from Sacramento.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" type="image/svg+xml" href="images/emblem.svg">
+<link rel="preload" as="image" href="images/hero.webp" media="(min-width: 901px)">
+<link rel="preload" as="image" href="images/hero-m.webp" media="(max-width: 900px)">
+<style>
+@font-face{font-family:B612;font-weight:400;font-display:swap;src:url(fonts/b612-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:B612;font-weight:700;font-display:swap;src:url(fonts/b612-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Semi Condensed';font-weight:500;font-display:swap;src:url(fonts/barlow-semi-condensed-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Barlow Semi Condensed';font-weight:600;font-display:swap;src:url(fonts/barlow-semi-condensed-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:Domine;font-weight:700;font-display:swap;src:url(fonts/domine-latin-700-normal.woff2) format('woff2')}
+:root{--ink:#10294a;--stripe:#0f5aa5;--tip:#e4590c;--sun:#f5842a;--gel:#fff;--haze:#e6edf2;--line:#c3d0db;--mute:#4b6079;--pad:clamp(20px,5vw,76px);--head:68px;--strip:32px}
+*,*:before,*:after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--head) + 12px);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--gel);color:var(--ink);font:400 16px/1.62 B612,Verdana,sans-serif}
+h1,h2,h3,.big{font-family:'Barlow Semi Condensed','Arial Narrow',sans-serif;font-weight:600;line-height:1.02;letter-spacing:-.012em;margin:0;text-wrap:balance}
+h2{font-size:clamp(36px,4.6vw,64px)}
+h3{font-size:clamp(24px,2.1vw,30px);line-height:1.12}
+p{margin:0;text-wrap:pretty}
+a{color:inherit}
+img{display:block;max-width:100%}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.btn{display:inline-flex;align-items:center;min-height:52px;padding:0 24px;border-radius:4px;font-weight:700;font-size:16px;text-decoration:none;white-space:nowrap}
+.btn.go{background:var(--tip);color:#fff}.btn.go:hover{background:#c64a05}
+.btn.alt{border:2px solid currentColor}
+.link{color:var(--stripe);font-weight:700;text-underline-offset:4px}
+.link:hover{color:var(--tip)}
+
+.note{height:var(--strip);background:var(--ink);color:#dbe6f0;font-size:12.5px;display:grid;place-items:center;text-align:center}
+header{position:sticky;top:0;z-index:20;height:var(--head);background:#fff;border-bottom:3px solid var(--stripe);display:flex;align-items:center;gap:28px;padding:0 var(--pad)}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto;color:var(--stripe);font:700 clamp(15px,1.5vw,20px)/1.1 Domine,Georgia,serif;letter-spacing:.03em;text-transform:uppercase}
+.brand svg{width:68px;height:44px;flex:none}
+nav{display:flex;gap:26px;font-size:15px}
+nav a{text-decoration:none}nav a:hover{color:var(--tip)}
+header .tel{font-weight:700;text-decoration:none;color:var(--tip);white-space:nowrap}
+
+.hero{position:relative;height:calc(100vh - var(--head) - var(--strip));height:calc(100svh - var(--head) - var(--strip));min-height:540px;overflow:hidden;background:#5d6a6e;color:#fff}
+.hero picture{position:absolute;inset:0;overflow:hidden}
+.hero img{width:100%;height:100%;object-fit:cover;object-position:0 48%;animation:drift 24s ease-out both;transform-origin:35% 50%}
+@keyframes drift{from{transform:scale(1.07)}to{transform:none}}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,transparent 52%,rgba(9,26,49,.6) 82%)}
+.hero div{position:absolute;z-index:2;right:var(--pad);bottom:clamp(36px,8vh,84px);width:min(27.5vw,600px)}
+h1{font-size:clamp(38px,4.5vw,96px);line-height:.98}
+.hero p{margin:22px 0 28px;font-size:clamp(16px,1.25vw,19px)}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+
+.field{display:grid;grid-template-columns:1.1fr 1.5fr 1.2fr;padding:0 var(--pad);border-bottom:1px solid var(--line)}
+.field>div{padding:34px 32px 34px 0;display:flex;gap:22px;align-items:center}
+.field>div+div{border-left:1px solid var(--line);padding-left:32px}
+.field strong{display:block;font:600 28px/1.1 'Barlow Semi Condensed',sans-serif;margin-bottom:5px}
+.field small{font-size:14px;line-height:1.5;color:var(--mute);display:block}
+.field svg{flex:none;width:84px;height:84px}
+.dot{flex:none;width:16px;height:16px;border-radius:50%;background:var(--mute)}.dot.on{background:#2b9a55}
+
+section{padding:clamp(72px,9vw,132px) var(--pad)}
+.rides{background:var(--haze)}
+.rhead{display:flex;flex-wrap:wrap;gap:24px 60px;align-items:end;justify-content:space-between;margin-bottom:34px}
+.rhead p{max-width:52ch;margin-top:18px}
+.seg{display:inline-flex;border:2px solid var(--ink);border-radius:4px;overflow:hidden;background:#fff}
+.seg button{appearance:none;border:0;background:none;font:700 15px B612,sans-serif;color:var(--ink);padding:0 20px;min-height:48px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--ink);color:#fff}
+.seg button:focus-visible{outline-offset:-5px}
+.board{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(320px,1fr);background:#fff;border:1px solid var(--line)}
+.chart{padding:26px 22px 14px 14px;border-right:1px solid var(--line)}
+.chart svg{display:block;width:100%;height:auto}
+.chart text{font:400 14px B612,sans-serif;fill:var(--mute)}
+.chart .alt{fill:var(--ink);font-weight:700}
+.trace{cursor:pointer}
+.trace path{fill:none;stroke:#93a9bd;stroke-width:3;transition:stroke .2s}
+.trace .hit{stroke:transparent;stroke-width:34}
+.trace .tow{stroke-dasharray:3 7}
+.trace circle{fill:#93a9bd;transition:fill .2s}
+.trace.on path:not(.hit){stroke:var(--tip);stroke-width:5}.trace.on circle{fill:var(--tip)}
+.opts{display:grid;grid-template-rows:repeat(3,1fr)}
+.opt{appearance:none;text-align:left;border:0;border-bottom:1px solid var(--line);background:none;color:inherit;font:inherit;padding:22px 26px;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:4px 16px;align-content:center;border-left:6px solid transparent}
+.opt:last-child{border-bottom:0}
+.opt[aria-pressed=true]{border-left-color:var(--tip);background:#fff8f3}
+.opt:hover{background:#f7fafc}.opt[aria-pressed=true]:hover{background:#fff8f3}
+.opt .big{font-size:27px}.opt .pr{font-size:32px}
+.opt span:last-child{grid-column:1/-1;font-size:14.5px;line-height:1.55;color:var(--mute)}
+.fine{margin-top:20px;font-size:14.5px;color:var(--mute);max-width:92ch}
+.also{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px);margin-top:clamp(48px,6vw,80px)}
+.also>div{border-top:3px solid var(--ink);padding-top:22px}
+.also .row{display:flex;justify-content:space-between;gap:20px;align-items:baseline;margin-bottom:12px}
+.also .big{font-size:32px}
+
+.learn{padding:0;display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1fr)}
+.learn .pic{position:relative;min-height:640px}
+.learn .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:42% 50%}
+.learn .txt{padding:clamp(64px,8vw,116px) var(--pad) clamp(64px,8vw,116px) clamp(28px,5vw,80px)}
+.path{list-style:none;margin:40px 0 0;padding:0}
+.path li{position:relative;padding:0 0 30px 40px}
+.path li:before{content:"";position:absolute;left:0;top:5px;width:22px;height:22px;border-radius:50%;border:4px solid var(--stripe);background:#fff}
+.path li:not(:last-child):after{content:"";position:absolute;left:9.5px;top:27px;bottom:-5px;width:3px;background:var(--stripe)}
+.path li:last-child:before{background:var(--tip);border-color:var(--tip)}
+.path p{margin-top:6px;color:var(--mute)}
+.cost{display:grid;grid-template-columns:1fr 1fr;gap:28px;border-top:1px solid var(--line);padding-top:26px;margin:4px 0 30px}
+.cost .big{font-size:30px;display:block;margin-bottom:6px}
+.cost small{font-size:14.5px;color:var(--mute);display:block;line-height:1.5}
+
+.fleet{background:var(--ink);color:#fff;padding-bottom:clamp(64px,8vw,110px)}
+.fleet .top{display:grid;grid-template-columns:1fr minmax(0,1.05fr);gap:clamp(28px,5vw,80px);align-items:end;margin-bottom:46px}
+.fleet .top p{margin-top:20px;max-width:50ch;color:#cfdce8}
+.fleet .top img{width:100%;aspect-ratio:1.95;object-fit:cover}
+.gl{display:grid;grid-template-columns:minmax(210px,1fr) minmax(0,2fr) 130px;gap:8px 34px;align-items:center;padding:22px 0;border-top:1px solid #35506f}
+.gl:last-of-type{border-bottom:1px solid #35506f}
+.gl p{font-size:14.5px;color:#b9cadb;margin-top:5px;line-height:1.5}
+.gl svg{width:100%;height:auto;display:block;overflow:visible}
+.gl .pr{text-align:right;font-size:28px}
+.gl .pr small{display:block;font:400 13px/1.4 B612,sans-serif;letter-spacing:0;color:#b9cadb;margin-top:3px}
+.fleet .fine{color:#b9cadb}
+
+.family{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(36px,6vw,100px);align-items:start}
+.family .lead{margin-top:22px;max-width:46ch}
+.crew{display:grid;gap:26px;list-style:none;margin:0;padding:0}
+.crew li{display:grid;grid-template-columns:104px 1fr;gap:22px;align-items:center}
+.crew img{width:104px;height:104px;object-fit:cover}
+.crew p{font-size:15px;color:var(--mute);margin-top:4px}
+
+.hangar{padding:0;background:var(--haze)}
+.hangar .shot{height:min(72vh,680px);overflow:hidden}
+.hangar .shot img{width:100%;height:100%;object-fit:cover;object-position:50% 38%}
+.hangar .in{padding:clamp(48px,6vw,84px) var(--pad) clamp(64px,8vw,112px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:clamp(32px,6vw,96px)}
+.hangar p{margin-top:20px;max-width:46ch}
+.hist{width:100%;border-collapse:collapse}
+.hist th,.hist td{text-align:left;padding:13px 0;border-bottom:1px solid #bccad6;font-weight:400;vertical-align:baseline}
+.hist th{font:600 25px/1 'Barlow Semi Condensed',sans-serif;width:88px;color:var(--stripe)}
+.hist td:last-child{text-align:right;color:var(--mute);font-size:14.5px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:28px}
+
+.pilots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,4vw,64px)}
+.pilots h2{grid-column:1/-1}
+.pilots p{margin:12px 0 14px;color:var(--mute)}
+
+.visit{padding:0;background:var(--stripe);color:#fff;display:grid;grid-template-columns:1.15fr 1fr}
+.visit .in{padding:clamp(64px,8vw,116px) clamp(28px,5vw,80px) clamp(64px,8vw,116px) var(--pad)}
+.visit h2{margin-bottom:20px}.visit .in p{max-width:48ch}.visit .acts{margin-top:30px}
+.visit dl{margin:0;background:#0b4988;padding:clamp(48px,8vw,116px) var(--pad) clamp(48px,8vw,116px) clamp(28px,4vw,64px);display:grid;gap:26px;align-content:center}
+.visit dt{font:600 23px/1.2 'Barlow Semi Condensed',sans-serif;margin-bottom:4px}.visit dd{margin:0;color:#dce9f5}
+footer{padding:30px var(--pad);display:flex;flex-wrap:wrap;gap:10px 30px;justify-content:space-between;font-size:14px;color:var(--mute)}
+.callbar{display:none}
+
+@media(max-width:1180px){nav{display:none}}
+@media(max-width:1020px){
+ .field{grid-template-columns:1fr;padding:0 var(--pad)}.field>div,.field>div+div{padding:22px 0;border-left:0}.field>div+div{border-top:1px solid var(--line)}
+ .board,.learn,.family,.fleet .top,.hangar .in,.visit{grid-template-columns:minmax(0,1fr)}
+ .chart{border-right:0;border-bottom:1px solid var(--line)}
+ .learn .pic{min-height:0;height:min(90vw,560px)}.learn .txt{padding-inline:var(--pad)}
+ .visit dl{padding-inline:var(--pad)}
+}
+@media(max-width:900px){
+ :root{--head:60px}
+ body{padding-bottom:64px}
+ header .tel{display:none}.brand svg{width:56px;height:37px}.brand{font-size:16px}
+ .hero{display:flex;flex-direction:column;background:var(--ink);height:calc(100svh - var(--head) - var(--strip) - 64px);min-height:500px}
+ .hero picture{position:relative;inset:auto;flex:1 1 0;min-height:0}
+ .hero img{object-position:42% 50%;position:absolute;inset:0}
+ .hero:after{display:none}
+ .hero div{position:static;width:auto;padding:22px var(--pad) 26px}
+ h1{font-size:clamp(38px,11.4vw,54px)}.hero p{margin:12px 0 18px;font-size:15.5px;line-height:1.5}
+ .hero .go{display:none}.hero .alt{width:100%;justify-content:center}
+ .chart{padding:16px 8px 8px 4px}.chart text{font-size:27px}.gl text{font-size:36px!important}
+ .also,.pilots{grid-template-columns:1fr;gap:40px}
+ .rhead .seg{width:100%}.seg button{flex:1;padding:0 8px}
+ .opt{padding:20px 18px}
+ .cost{grid-template-columns:1fr;gap:20px}
+ .gl{grid-template-columns:1fr auto;gap:14px 18px}.gl>div:nth-child(2){grid-column:1/-1;order:3}
+ .hangar .shot{height:auto;aspect-ratio:1.25}
+ .hist td:last-child{display:none}
+ .callbar{position:fixed;inset:auto 0 0;height:64px;z-index:30;display:grid;grid-template-columns:1.4fr 1fr;background:#fff;border-top:1px solid var(--line)}
+ .callbar a{display:grid;place-items:center;font-weight:700;text-decoration:none;font-size:15.5px}.callbar a:first-child{background:var(--tip);color:#fff}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero img{animation:none}*{transition:none!important}}
+</style>
+</head>
+<body>
+<div class="note">Design preview. Not the official Williams Soaring site.</div>
+<header>
+ <a class="brand" href="#top" aria-label="Williams Soaring Center, home"><svg viewBox="0 0 106 68" aria-hidden="true"><circle cx="54" cy="32" r="31" fill="#f5842a"/><path d="M2 62L16 50l8 3 9-13 6 4 7-9 7 7 8-5 9 11 8 1 10 9 14 6z" fill="#fff" stroke="#1b1b1b" stroke-width="2" stroke-linejoin="round"/><path d="M36 24.6l17-1.5L73 12l1.2 1.2L58.6 23l14.8-.6 4.6-4.6 1.8.3-2.6 6.4-19.6 2L43 33l-2.2-.6 7.8-5.6-12-.8z" fill="#fff"/></svg><span>Williams Soaring Center</span></a>
+ <nav aria-label="Main"><a href="#rides">Rides</a><a href="#learn">Learn to fly</a><a href="#fleet">Fleet and rental</a><a href="#hangar">Historic aircraft</a><a href="#pilots">For pilots</a><a href="#visit">Visit</a></nav>
+ <a class="tel" href="tel:+15304735600">530-473-5600</a>
+</header>
+
+<main id="top">
+<div class="hero">
+ <picture><source media="(max-width:900px)" srcset="images/hero-m.webp"><img src="images/hero.webp" alt="A white ASK 21 B glider with two people aboard, banking over oak-covered hills" fetchpriority="high"></picture>
+ <div>
+  <h1>Let go of the tow plane and it all goes quiet</h1>
+  <p>Glider rides, lessons and rentals from our own field in Williams, California, about an hour from Sacramento.</p>
+  <span class="acts"><a class="btn go" href="tel:+15304735600">Call 530-473-5600</a><a class="btn alt" href="#rides">Compare rides</a></span>
+ </div>
+</div>
+
+<div class="field" aria-label="The field today">
+ <div><i class="dot" id="dot"></i><p><strong id="open">Open Thursday to Monday</strong><small>Regular hours are 8 am to 5 pm. Closed Tuesday and Wednesday.</small></p></div>
+ <div>
+  <svg viewBox="0 0 100 100" role="img" aria-label="Runway 16/34 with the current wind direction"><circle cx="50" cy="50" r="47" fill="none" stroke="#c3d0db" stroke-width="2"/><g transform="rotate(-20 50 50)"><rect x="44" y="16" width="12" height="68" fill="#10294a"/><path d="M50 22v56" stroke="#fff" stroke-width="1.6" stroke-dasharray="6 5"/></g><g id="arrow" style="display:none"><path d="M50 0l9 0-9 20-9-20z" fill="#e4590c"/></g></svg>
+  <p><strong id="wx">Runway 16/34</strong><small id="wxs">Our private airport, CN12. Pilots flying in need permission first.</small></p>
+ </div>
+ <div><p><strong>Book rides ahead</strong><small>Call about three weeks ahead for a weekend, two weeks for a weekday.</small></p></div>
+</div>
+
+<section class="rides" id="rides">
+ <div class="rhead">
+  <div><h2>Choose how high you want to let go</h2><p>Every ride is priced by the altitude where you release from the tow plane. Higher means a longer flight and a wider view. An FAA commercial pilot flies every one.</p></div>
+  <div class="seg" role="group" aria-label="Number of passengers"><button type="button" aria-pressed="true" data-n="0">One passenger</button><button type="button" aria-pressed="false" data-n="1">Two passengers</button></div>
+ </div>
+ <div class="board">
+  <div class="chart"><svg viewBox="40 24 910 466" role="img" aria-label="Release height and approximate flight time of the three rides"><path d="M78.0 440 L190 424 240 430 300 398 330 404 352 388 372 408 430 424 520 412 600 428 700 416 790 430 930 420 930 440z" fill="#dfe8ee"/><path d="M78 440H930" stroke="#10294a" stroke-width="2"/><path d="M78 231H930" stroke="#d5dfe7" stroke-width="1"/><text class="alt" x="930" y="223" text-anchor="end">3,000 ft</text><path d="M78 162H930" stroke="#d5dfe7" stroke-width="1"/><text class="alt" x="930" y="154" text-anchor="end">4,000 ft</text><path d="M78 73H930" stroke="#d5dfe7" stroke-width="1"/><text class="alt" x="930" y="65" text-anchor="end">5,280 ft</text><text x="78" y="472" text-anchor="middle">Tow</text><text x="284" y="472" text-anchor="middle">10 min</text><text x="490" y="472" text-anchor="middle">20 min</text><text x="696" y="472" text-anchor="middle">30 min</text><text x="902" y="472" text-anchor="middle">40 min</text><g class="trace"><path class="hit" d="M186 231 C292 239 375 361 490 440"/><path class="tow" d="M78 440 L186 231"/><path d="M186 231 C292 239 375 361 490 440"/><circle cx="186" cy="231" r="8"/></g><g class="trace"><path class="hit" d="M222 162 C388 170 516 334 696 440"/><path class="tow" d="M78 440 L222 162"/><path d="M222 162 C388 170 516 334 696 440"/><circle cx="222" cy="162" r="8"/></g><g class="trace"><path class="hit" d="M268 73 C490 81 661 301 902 440"/><path class="tow" d="M78 440 L268 73"/><path d="M268 73 C490 81 661 301 902 440"/><circle cx="268" cy="73" r="8"/></g></svg></div>
+  <div class="opts" id="opts"></div>
+ </div>
+ <p class="fine">Weight limits: 242 lb for one passenger, 350 lb combined for two. Getting in is a bit like climbing out of a bathtub, so you need to be able to do that on your own. Flights may be rescheduled for weather. The chart is an illustration, and flight times are approximate.</p>
+ <div class="also">
+  <div><div class="row"><h3>Discovery flight</h3><span class="big">$250</span></div><p>For anyone wondering about becoming a pilot. About 30 minutes of ground introduction, a tow to 4,000 feet and 25 to 30 minutes in the air. Limits are 6'3" and 242 lb.</p></div>
+  <div><div class="row"><h3>Top Gun aerobatic ride</h3><span class="big">$275</span></div><p>Loops, rolls and wingovers from 4,000 feet, for one passenger up to 230 lb. Tell your pilot how mild or wild you want it.</p></div>
+ </div>
+ <p style="margin-top:44px"><a class="link" href="https://williamssoaring.ampbusinessservices.com/gc">Give a ride as a gift certificate</a></p>
+</section>
+
+<section class="learn" id="learn">
+ <div class="pic"><img src="images/ask21-hangar.webp" alt="Nose and tandem cockpit of an ASK 21 B two-seat trainer in the hangar" loading="lazy"></div>
+ <div class="txt">
+  <h2>From your first lesson to your license</h2>
+  <ol class="path">
+   <li><h3>Discovery flight</h3><p>Meet the glider, get the basics on the ground and see how it feels in the air.</p></li>
+   <li><h3>Solo</h3><p>You can fly alone from age 14. It usually takes 30 to 50 flights to get there.</p></li>
+   <li><h3>Private glider pilot</h3><p>From age 16, with at least 10 hours of flight time, 20 training flights and 10 solo flights. Then the FAA knowledge test and a check ride. We have an FAA examiner on staff.</p></li>
+   <li><h3>Farther and higher</h3><p>Cross-country, mountain wave, SSA badges, and commercial or instructor ratings.</p></li>
+  </ol>
+  <div class="cost">
+   <div><span class="big">$7,500 to $9,500</span><small>Estimated total for a first-time pilot</small></div>
+   <div><span class="big">$5,500 to $7,800</span><small>Estimated glider add-on if you already hold a license and are current</small></div>
+  </div>
+  <p>You don't need a medical certificate for any glider rating.</p>
+  <p style="margin-top:26px"><a class="btn go" href="tel:+15304735600">Ask about lessons</a></p>
+ </div>
+</section>
+
+<section class="fleet" id="fleet">
+ <div class="top"><div><h2>Eight Schleicher gliders, wing to wing</h2><p>Learn in the two-seater, solo in the single-seater, then move up to longer wings. Every wingspan below is drawn to the same scale.</p></div><img src="images/asw24.webp" alt="ASW 24 single-seat glider in flight against a blue sky" loading="lazy"></div>
+<div class="gl"><div><h3>ASK 23</h3><p>Two single-seaters. The usual first solo glider, 34:1 glide.</p></div><div><svg viewBox="0 0 830 62" role="img" aria-label="Wingspan 15 metres"><path d="M90 17 Q225 27 351 31 L351 38 Q208.8 34 90 17z M630 17 Q495 27 369 31 L369 38 Q511.2 34 630 17z" fill="#fff"/><ellipse cx="360" cy="35" rx="11" ry="16" fill="#fff"/><path d="M351 31a9 10 0 0118 0z" fill="#7ea9d6"/><path d="M336 7h48" stroke="#fff" stroke-width="3"/><path d="M360 7v14" stroke="#fff" stroke-width="3"/><text x="642" y="24" fill="#b9cadb" style="font:400 17px B612,sans-serif">15 m</text></svg></div><div class="big pr">$60<small>an hour</small></div></div><div class="gl"><div><h3>ASW 24</h3><p>Two single-seaters for high-performance cross-country, 44:1 glide.</p></div><div><svg viewBox="0 0 830 62" role="img" aria-label="Wingspan 15 metres"><path d="M90 17 Q225 27 351 31 L351 38 Q208.8 34 90 17z M630 17 Q495 27 369 31 L369 38 Q511.2 34 630 17z" fill="#fff"/><ellipse cx="360" cy="35" rx="11" ry="16" fill="#fff"/><path d="M351 31a9 10 0 0118 0z" fill="#7ea9d6"/><path d="M336 7h48" stroke="#fff" stroke-width="3"/><path d="M360 7v14" stroke="#fff" stroke-width="3"/><text x="642" y="24" fill="#b9cadb" style="font:400 17px B612,sans-serif">15 m</text></svg></div><div class="big pr">$60<small>an hour</small></div></div><div class="gl"><div><h3>ASK 21 B</h3><p>Two two-seat trainers, 34:1 glide. This is the one in the photo up top.</p></div><div><svg viewBox="0 0 830 62" role="img" aria-label="Wingspan 17 metres"><path d="M54 17 Q207 27 351 31 L351 38 Q188.64 34 54 17z M666 17 Q513 27 369 31 L369 38 Q531.36 34 666 17z" fill="#fff"/><ellipse cx="360" cy="35" rx="11" ry="16" fill="#fff"/><path d="M351 31a9 10 0 0118 0z" fill="#7ea9d6"/><path d="M336 7h48" stroke="#fff" stroke-width="3"/><path d="M360 7v14" stroke="#fff" stroke-width="3"/><text x="678" y="24" fill="#b9cadb" style="font:400 17px B612,sans-serif">17 m</text></svg></div><div class="big pr">$65<small>an hour</small></div></div><div class="gl"><div><h3>ASK 21 Mi</h3><p>One two-seater with its own engine for self-launching.</p></div><div><svg viewBox="0 0 830 62" role="img" aria-label="Wingspan 17 metres"><path d="M54 17 Q207 27 351 31 L351 38 Q188.64 34 54 17z M666 17 Q513 27 369 31 L369 38 Q531.36 34 666 17z" fill="#fff"/><ellipse cx="360" cy="35" rx="11" ry="16" fill="#fff"/><path d="M351 31a9 10 0 0118 0z" fill="#7ea9d6"/><path d="M336 7h48" stroke="#fff" stroke-width="3"/><path d="M360 7v14" stroke="#fff" stroke-width="3"/><text x="678" y="24" fill="#b9cadb" style="font:400 17px B612,sans-serif">17 m</text></svg></div><div class="big pr">$85<small>an hour, plus engine time</small></div></div><div class="gl"><div><h3>ASG 32 Mi</h3><p>One high-performance two-seat motorglider. Advanced pilots only.</p></div><div><svg viewBox="0 0 830 62" role="img" aria-label="Wingspan 20 metres"><path d="M0 17 Q180 27 351 31 L351 38 Q158.4 34 0 17z M720 17 Q540 27 369 31 L369 38 Q561.6 34 720 17z" fill="#fff"/><ellipse cx="360" cy="35" rx="11" ry="16" fill="#fff"/><path d="M351 31a9 10 0 0118 0z" fill="#7ea9d6"/><path d="M336 7h48" stroke="#fff" stroke-width="3"/><path d="M360 7v14" stroke="#fff" stroke-width="3"/><text x="732" y="24" fill="#b9cadb" style="font:400 17px B612,sans-serif">20 m</text></svg></div><div class="big pr">$100<small>an hour, plus engine time</small></div></div>
+ <p class="fine">Hourly glider rental. Tows are $2.00 per hundred feet, so $60 to 3,000 feet. Instruction is $80 an hour. Renting needs an instructor sign-off. Rates can change, so please check with the office.</p>
+</section>
+
+<section class="family" id="family">
+ <div><h2>The Mayes family runs the field</h2><p class="lead">Rex took over the family gliderport in Vacaville in 1984, on a break from college. It moved to Williams in 1993. He, Noelle and their sons Ben and Nick still tow the gliders, teach the students and fix the aircraft.</p><img src="images/buttes.webp" alt="Gliders and tow planes lined up on the field, with the Sutter Buttes on the horizon" loading="lazy" style="margin-top:34px;width:100%"></div>
+ <ul class="crew">
+  <li><img src="images/rex.webp" alt="Rex Mayes" loading="lazy"><div><h3>Rex Mayes</h3><p>Glider instructor, FAA examiner and chief inspector of the repair station</p></div></li>
+  <li><img src="images/noelle.webp" alt="Noelle Mayes" loading="lazy"><div><h3>Noelle Mayes</h3><p>Office manager and tow pilot, here since 1991</p></div></li>
+  <li><img src="images/ben.webp" alt="Ben Mayes" loading="lazy"><div><h3>Ben Mayes</h3><p>Glider instructor and tow pilot, soloed on his 14th birthday</p></div></li>
+  <li><img src="images/nick.webp" alt="Nick Mayes" loading="lazy"><div><h3>Nick Mayes</h3><p>Tow pilot and shop technician, also soloed on his 14th birthday</p></div></li>
+  <li><img src="images/charlie.webp" alt="Charlie Hayes" loading="lazy"><div><h3>Charlie Hayes</h3><p>Glider and airplane instructor, flying gliders since 1967</p></div></li>
+ </ul>
+</section>
+
+<section class="hangar" id="hangar">
+ <div class="shot"><img src="images/hangar.webp" alt="ASK 21 glider in the hangar in front of vintage aircraft" loading="lazy"></div>
+ <div class="in">
+  <div><h2>Six historic aircraft share the hangar</h2><p>Come and see them Thursday to Monday, 10 am to 3 pm. You don't need to book a flight.</p>
+   <div class="pair"><img src="images/nc1848.webp" alt="1927 Travel Air 2000 biplane" loading="lazy"><img src="images/n4099z.webp" alt="1964 Piper Super Cub in flight" loading="lazy"></div></div>
+  <table class="hist"><tbody>
+   <tr><th scope="row">1927</th><td>Curtiss-Wright Travel Air 2000</td><td>NC1848</td></tr>
+   <tr><th scope="row">1937</th><td>Beechcraft Staggerwing E17B</td><td>NC18044</td></tr>
+   <tr><th scope="row">1943</th><td>Grumman Goose G-21A</td><td>N401SJ</td></tr>
+   <tr><th scope="row">1958</th><td>Cessna 182A, converted to a 180</td><td>N4970D</td></tr>
+   <tr><th scope="row">1964</th><td>Piper Super Cub PA-18-150</td><td>N4099Z</td></tr>
+   <tr><th scope="row">1967</th><td>Cessna 310J</td><td>N3154L</td></tr>
+  </tbody></table>
+ </div>
+</section>
+
+<section class="pilots" id="pilots">
+ <h2>For pilots and owners</h2>
+ <div><h3>Repair station</h3><p>FAA certified repair station for fiberglass sailplanes, on the field. The shop rate is $125 an hour.</p><a class="link" href="https://www.williamssoaring.com/repair.html">Repair shop details</a></div>
+ <div><h3>New Schleicher sailplanes</h3><p>We're the USA dealer for Alexander Schleicher, for new gliders and ongoing support.</p><a class="link" href="https://www.williamssoaring.com/schleicher.html">See the current models</a></div>
+ <div><h3>Flying here</h3><p>Read the field procedures before you visit. Glider trailer parking is $75 a month.</p><a class="link" href="https://www.williamssoaring.com/pilot-info.html">Required pilot reading</a></div>
+</section>
+
+<section class="visit" id="visit">
+ <div class="in"><h2>Come out to Williams</h2><p>Take Interstate 5 to exit 577 and head east for half a mile. The road ends at a stop sign, and the gliderport is across the street.</p>
+ <div class="acts"><a class="btn go" href="tel:+15304735600">Call 530-473-5600</a><a class="btn alt" href="https://www.google.com/maps/search/?api=1&query=Williams+Soaring+Center+2668+Husted+Road+Williams+CA">Get directions</a></div></div>
+ <dl>
+  <div><dt>Address</dt><dd>2668 Husted Road, Williams, CA 95987</dd></div>
+  <div><dt>Hours</dt><dd>Thursday to Monday, 8 am to 5 pm</dd></div>
+  <div><dt>Email</dt><dd><a href="mailto:info@williamssoaring.com">info@williamssoaring.com</a></dd></div>
+  <div><dt>Drive time</dt><dd>About 1 hour from Sacramento, 2 hours from the Bay Area</dd></div>
+ </dl>
+</section>
+</main>
+<footer><span>Williams Soaring Center, SSA business partner</span><span>Rates from the center's site, updated December 29, 2026</span></footer>
+<div class="callbar"><a href="tel:+15304735600">Call to book</a><a href="https://www.google.com/maps/search/?api=1&query=Williams+Soaring+Center+2668+Husted+Road+Williams+CA">Directions</a></div>
+
+<script>
+(function(){
+ var R=[
+  {ft:'3,000 feet',min:20,n:['Fun for One','Shared Magic'],p:[145,195],v:'A scenic look over the valley and the local area.'},
+  {ft:'4,000 feet',min:30,n:['Silver Hawk','Fantastic Journey'],p:[215,265],v:'On a nice day, see the Sutter Buttes, Mt. Lassen and Snow Mountain.'},
+  {ft:'One mile up',min:40,n:['Golden Eagle','Mile High'],p:[285,335],v:'5,280 feet. On a clear day the view runs from Mt. Shasta to the High Sierra.'}];
+ var pax=0,sel=2,box=document.getElementById('opts'),tr=document.querySelectorAll('.trace');
+ R.forEach(function(r,i){var b=document.createElement('button');b.type='button';b.className='opt';b.onclick=function(){sel=i;draw()};box.appendChild(b)});
+ tr.forEach(function(t,i){t.addEventListener('click',function(){sel=i;draw()})});
+ function draw(){
+  [].forEach.call(box.children,function(b,i){var r=R[i];b.setAttribute('aria-pressed',i===sel);
+   b.innerHTML='<span class="big">'+r.n[pax]+'</span><span class="big pr">$'+r.p[pax]+'</span><span><b>'+r.ft+', about '+r.min+' minutes.</b> '+r.v+'</span>'});
+  tr.forEach(function(t,i){t.classList.toggle('on',i===sel)});
+  tr[sel].parentNode.appendChild(tr[sel]);
+ }
+ document.querySelectorAll('.seg button').forEach(function(b){b.onclick=function(){pax=+b.dataset.n;document.querySelectorAll('.seg button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});draw()}});
+ draw();
+
+ var f=new Intl.DateTimeFormat('en-US',{timeZone:'America/Los_Angeles',weekday:'short',hour:'numeric',hour12:false}).formatToParts(new Date()),o={};
+ f.forEach(function(x){o[x.type]=x.value});var h=+o.hour%24,up=['Thu','Fri','Sat','Sun','Mon'].indexOf(o.weekday)>-1&&h>=8&&h<17;
+ if(up){document.getElementById('open').textContent='Regular hours: open now';document.getElementById('dot').classList.add('on')}
+
+ var W={N:0,NNE:22,NE:45,ENE:67,E:90,ESE:112,SE:135,SSE:157,S:180,SSW:202,SW:225,WSW:247,W:270,WNW:292,NW:315,NNW:337};
+ fetch('https://api.weather.gov/gridpoints/STO/24,98/forecast/hourly').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){
+  var now=Date.now(),p=j.properties.periods.filter(function(x){return new Date(x.endTime)>now})[0];if(!p)return;
+  var mph=parseInt(p.windSpeed,10),calm=!mph;
+  document.getElementById('wx').textContent=p.temperature+'°F, '+(calm?'calm':'wind '+p.windDirection+' '+p.windSpeed);
+  document.getElementById('wxs').textContent=p.shortForecast+'. National Weather Service forecast for this hour, shown over runway 16/34.';
+  if(!calm&&p.windDirection in W){var a=document.getElementById('arrow');a.setAttribute('transform','rotate('+W[p.windDirection]+' 50 50)');a.style.display=''}
+ }).catch(function(){});
+})();
+</script>
+</body>
+</html>
