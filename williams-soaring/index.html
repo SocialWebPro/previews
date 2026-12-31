@@ -51,7 +51,8 @@ header .tel{font-weight:700;text-decoration:none;color:var(--tip);white-space:no
 .reel:after{content:"";position:absolute;inset:0;z-index:2;background:linear-gradient(transparent 46%,rgba(16,41,74,.62) 68%,rgba(16,41,74,.94))}
 .say{position:absolute;z-index:3;left:var(--pad);right:var(--pad);bottom:clamp(26px,4.6vh,52px)}
 .say h1{font-size:clamp(42px,4.5vw,88px);max-width:12.5em}
-.row{display:flex;align-items:center;gap:32px;padding-right:330px;margin-top:clamp(16px,2.6vh,28px)}
+.under .acts{flex:none}
+.under{display:flex;align-items:center;gap:32px;padding-right:330px;margin-top:clamp(16px,2.6vh,28px)}
 .plate{position:absolute;z-index:4;right:var(--pad);bottom:clamp(26px,4.6vh,52px);min-height:52px;display:flex;align-items:center;gap:20px;text-align:right;font-size:14.5px;line-height:1.35}
 .plate b{display:block;font:600 24px/1.1 'Barlow Semi Condensed',sans-serif}
 .plate button{flex:none;width:44px;height:44px;border:2px solid #fff;border-radius:50%;background:rgba(16,41,74,.45);color:#fff;padding:0;display:grid;place-items:center;cursor:pointer}
@@ -163,6 +164,7 @@ footer{padding:30px var(--pad);display:flex;flex-wrap:wrap;gap:10px 30px;justify
 .callbar{display:none}
 
 @media(max-width:1200px){nav{display:none}}
+@media(min-width:901px) and (max-width:1200px){.under{display:block;padding-right:0;margin-top:10px}.say p{max-width:none;margin-bottom:16px}}
 @media(max-width:1020px){
  .field{grid-template-columns:1fr;padding:0 var(--pad)}.field>div,.field>div+div{padding:22px 0;border-left:0}.field>div+div{border-top:1px solid var(--line)}
  .board,.learn,.family,.fleet .top,.hangar .in,.visit{grid-template-columns:minmax(0,1fr)}
@@ -180,7 +182,7 @@ footer{padding:30px var(--pad);display:flex;flex-wrap:wrap;gap:10px 30px;justify
  .reel img{object-position:var(--atm,50% 50%)}
  .reel:after{background:linear-gradient(transparent 56%,rgba(16,41,74,.8) 80%,var(--ink) 97%)}
  .plate{position:static;margin-top:-58px;padding:0 var(--pad);justify-content:space-between;text-align:left;font-size:13.5px}.plate b{font-size:21px}
- .say{position:static;padding:16px var(--pad) 22px}.row{display:block;margin:0;padding:0}
+ .say{position:static;padding:16px var(--pad) 22px}.under{display:block;margin:0;padding:0}
  .say h1{font-size:clamp(38px,11.4vw,54px)}.say p{margin:12px 0 18px;font-size:15.5px;line-height:1.5}
  .say .go{display:none}.say .alt{width:100%;justify-content:center}
  .chart{padding:16px 8px 8px 4px}.chart text{font-size:27px}.gl text{font-size:36px!important}
@@ -218,7 +220,7 @@ footer{padding:30px var(--pad);display:flex;flex-wrap:wrap;gap:10px 30px;justify
  <div class="plate"><span id="plate"><b>ASW 24</b>In our rental fleet</span><button type="button" id="hold" aria-label="Pause the photos"><svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2h3.6v14H4zM10.4 2H14v14h-3.6z"/></svg></button></div>
  <div class="say">
   <h1>Let go of the tow plane and it all goes quiet</h1>
-  <div class="row">
+  <div class="under">
   <p>Glider rides, lessons and rentals from our own field in Williams, California, about an hour from Sacramento.</p>
   <span class="acts"><a class="btn go" href="tel:+15304735600">Call 530-473-5600</a><a class="btn alt" href="#rides">Compare rides</a></span>
   </div>
