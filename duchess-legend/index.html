@@ -89,6 +89,10 @@ form#req{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;max-width:560p
 footer{background:#020a30;color:#cfd9f0;padding:34px var(--pad);display:flex;flex-wrap:wrap;gap:14px 40px;justify-content:space-between;font-size:16px}
 .bar{display:none}
 @media(max-width:1360px){nav{gap:20px;font-size:16px}header{gap:22px}}@media(max-width:1240px){nav{display:none}}
+@media(min-width:901px){.ship{display:grid;grid-template-columns:1.35fr 1fr;column-gap:clamp(36px,5vw,80px);align-items:center;padding:clamp(56px,6vw,96px) max(var(--pad),calc(50% - 700px))}.ship.dark{grid-template-columns:1fr 1.35fr}
+.ship .wide{aspect-ratio:3/2}#duchess .wide{object-position:35% 50%}.ship.dark .wide{order:1}.ship .words{display:block;padding:0}.ship .words>div+div{margin-top:28px}.ship h2{font-size:clamp(46px,5vw,76px)}
+.ship .trio{grid-column:1/-1;order:2;padding:clamp(40px,4vw,60px) 0 0}
+.end{align-items:center;column-gap:clamp(36px,5vw,80px);padding:clamp(56px,6vw,96px) max(var(--pad),calc(50% - 700px))}.end img{height:auto;min-height:0;aspect-ratio:4/3}.end .in{padding:0}}
 @media(max-width:900px){.lt,.pts{grid-template-columns:minmax(0,1fr)}.pts{gap:28px}.legal dl{grid-template-columns:1fr 1fr;align-items:end}.rev ul{grid-template-columns:repeat(6,min(78vw,320px));overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--pad);margin:0 calc(-1*var(--pad));padding:0 var(--pad) 14px;gap:14px}.rev li{scroll-snap-align:start}.ask,.words,.pub,.know,.end{grid-template-columns:minmax(0,1fr)}.end .in{padding-left:var(--pad);order:-1}.pub img{order:-1}}
 @media(max-width:760px){:root{--head:70px}body{padding-bottom:64px}header{justify-content:center}.logo{margin:0}.logo img{width:123px}header .btn{display:none}
 .hero{height:max(540px,146vw)}.hero picture img{object-position:50% 100%}h1{font-size:clamp(38px,10.6vw,48px)}.say p{margin:12px 0 18px;font-size:17px}
@@ -161,7 +165,7 @@ table,tbody,tr,th,td{display:block;width:auto}thead{position:absolute;left:-9999
 <details><summary>What if the weather turns?</summary><p>If there’s heavy rain or gale force wind, the captain can reschedule your charter. That call is made no earlier than 4 hours before you leave.</p></details>
 <details><summary>Can a chef cook for us?</summary><p>Yes. A private chef builds the menu with you. Call for pricing.</p></details></div></section>
 
-<section class="end" id="book"><img src="images/group.webp" alt="A group on the bow of The Legend at sunset" width="1198" height="651" loading="lazy">
+<section class="end" id="book"><img src="images/group.webp" alt="A group on the bow of The Legend at sunset" width="2000" height="1500" loading="lazy">
 <div class="in"><h2>Request your date</h2><p>Send us the details and we’ll reply with your booking paperwork. Or call <a href="tel:+13107108544">310-710-8544</a> for The Legend, or <a href="tel:+13105708902">310-570-8902</a> for The Duchess.</p>
 <form id="req"><label class="w">Yacht<select name="y"><option>The Duchess</option><option>Zen</option><option>Admiral XL</option><option>The Legend</option><option>LEI, the catamaran</option></select></label>
 <label>Date<input type="date" name="d" required></label><label>Guests<input type="number" name="g" min="1" max="41" value="6" required></label>
